@@ -1,0 +1,9 @@
+Place these five MP4 files here, preserving filenames:
+
+publishing-platform.mp4
+seo-automation.mp4
+ollar-studios.mp4
+tindog.mp4
+repohandoff-demo.mp4
+
+The original four videos are not bundled. The RepoHandoff demo was reviewed but not bundled because it shows local paths and internal portfolio notes. A clean replacement with the same filename is recommended for public deployment.
